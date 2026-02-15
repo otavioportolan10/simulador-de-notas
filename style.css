@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* ========================= */
+
+body {
+    background: linear-gradient(135deg, #5f7cff, #7bd7fe);
+    /* Fundo suave */
+    color: #333333;
+    /* Cor do texto */
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+
+/* ========================= */
+
+.cardPrincipal {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    width: 38%;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    /* Sombra suave */
+    text-align: center;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    /* Maior espaçamento entre o título e o formulário */
+    justify-content: center;
+}
+
+.cardPrincipal .titulo h1 {
+    font-size: 2rem;
+    color: #1c3d6e;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.card {
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formulario {
+    margin-bottom: 20px;
+}
+
+.formulario .campo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 100%;
+}
+
+label {
+    margin-left: 4%;
+    font-size: 1.125rem;
+    color: #555555;
+}
+
+input {
+    margin: 0 auto;
+    width: 90%;
+    height: 40px;
+    padding: 8px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background-color: #f1f1f1;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #58a6ff;
+    background-color: #e6f7ff;
+}
+
+button {
+    width: 50%;
+    padding: 12px;
+    font-size: 1.125rem;
+    border: none;
+    background-color: #58a6ff;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s ease;
+    font-weight: 600;
+    margin: 0 AUTO;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background-color: #2a78de;
+}
+
+button:active {
+    transform: scale(0.98);
+    /* Efeito de clique */
+}
+
+#resultado {
+    margin: 0 AUTO;
+    width: 70%;
+    margin-top: 20px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 8px;
+    color: #ffffff;
+    background-color: #58a6ff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Mensagens de resultado */
+
+#resultado.green {
+    background-color: #28a745;
+    color: #fff;
+}
+
+#resultado.gold {
+    background-color: #ffc107;
+    color: #333;
+}
+
+#resultado.red {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+
+/* ========================= */
+
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+    .cardPrincipal {
+        padding: 20px;
+    }
+    .card {
+        padding: 15px;
+    }
+    button {
+        width: 70%;
+    }
+    #resultado {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .cardPrincipal {
+        padding: 15px;
+    }
+    .card {
+        padding: 10px;
+    }
+    button {
+        width: 80%;
+    }
+    #resultado {
+        font-size: 1rem;
+    }
+    .titulo h1 {
+        font-size: 1.5rem;
+    }
+}
+
+
+/* ========================= */
